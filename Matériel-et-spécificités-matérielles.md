@@ -2,3 +2,9 @@
 Il faut contrôler dans cette partie si l'ordinateur possède les capacités matérielles pour faire fonctionner *"High Sierra"*
 - Tout d'abord, appuyez sur l'icône de pomme en haut à gauche de l'écran.
 - Choisissez ensuite l'option *"À propos de ce Mac"*
+- Sur la page qui s'affiche donc, observons ce qui s'y trouve : 
+ 1. Pour le CPU : 2,4Ghz Intel core 2 duo.
+ 2. Pour la RAM : 4G 1067 MHz DDR3.
+ 3. Disque de démarrage OSX 2018.
+ 4. Graphisme : NVIDIA GeForce 320M 256 Mo.
+ 
