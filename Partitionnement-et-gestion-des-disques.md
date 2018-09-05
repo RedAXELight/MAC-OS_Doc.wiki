@@ -6,3 +6,4 @@ Afin de gérer le disque dans ses différentes facettes (formatage, réparation 
 - En haut à gauche de la page, cliquez sur la liste déroulante et choisissez *"Afficher tous les appareils"*.
 - On aperçoit désormais les disques dur et les partitions présentes sur l'ordinateur.
 - Pour partitionner, sélectionnez un disque et cliquer sur l'option *"Partitionner"*.
+- Cette étape terminée, appuyez sur *"Appliquer"*.
