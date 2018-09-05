@@ -1,7 +1,4 @@
 # Wiki pour le MA12
+Ce wiki à pour but de décrire les différentes marche à suivre ainsi que les différentes observations concernant le Mac mini utilisé durant le module.
 
-## Matériel pour OS
-Il faut contrôler dans cette partie si l'ordinateur possède les capacités matérielles pour faire fonctionner *"High Sierra"*
-- Tout d'abord, appuyez sur l'icône de pomme en haut à gauche de l'écran.
-- Choisissez ensuite l'option *"À propos de ce Mac"*
 
