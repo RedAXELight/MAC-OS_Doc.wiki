@@ -22,7 +22,7 @@
 
 ## Créer un groupe
 
-1. Suivez la même procédure "ajouter un utilisateur" pour accéder au menu _**Utilisateurs et groupes**_
+1. Suivez la même procédure "ajouter un utilisateur" pour accéder au menu _**Utilisateurs et groupes**_.
 
 2. Cliquez sur le cadenas pour le déverrouiller, puis saisissez le nom d'utilisateur et le mot de passe du compte administrateur.
 
@@ -41,3 +41,21 @@
 2. Sélectionnez un utilisateur standard ou géré dans la liste des utilisateurs, puis choisissez « Autoriser l’administration de cet ordinateur ».
 
 ## Autoriser des utilisateurs occasionnels à ouvrir une session en tant qu’invités
+
+1. Suivez la même procédure "ajouter un utilisateur" pour accéder au menu _**Utilisateurs et groupes**_.
+
+2. Sélectionnez Utilisateur invité dans la liste des utilisateurs.
+
+3. Sélectionnez Autoriser les invités à se connecter à cet ordinateur.
+
+4. Si vous le souhaitez, sélectionnez Activer le contrôle parental, puis cliquez sur Ouvrir les contrôles parentaux. Pour en savoir plus, consultez la section Configurer le contrôle parental.
+
+5. Pour permettre aux invités d’utiliser vos dossiers partagés depuis un autre ordinateur du réseau, sélectionnez « Autoriser les invités à se connecter à des dossiers partagés ».
+
+## Personnaliser l’ouverture de session
+
+1. Suivez la même procédure "ajouter un utilisateur" pour accéder au menu _**Utilisateurs et groupes**_.
+
+2. Cliquez sur le menu local « Ouverture de session automatique », puis choisissez un utilisateur ou Désactivé.
+
+3. Sélectionnez les options souhaitées. Si vous avez des questions, cliquez sur le bouton Aide pour obtenir des informations détaillées.
