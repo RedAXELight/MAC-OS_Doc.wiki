@@ -80,4 +80,48 @@ Si un petit volume avec un astérisque s’affiche, la partition est plus petite
 
 Après avoir partitionné un périphérique de stockage, une icône apparaît pour chaque volume dans les barres latérales d’Utilitaire de disque et du Finder.
 
+## Agrandir un volume formaté comme Mac OS étendu, MS-DOS (FAT) ou ExFAT
+
+Si vous avez plusieurs volumes formatés comme Mac OS étendu, MS-DOS (FAT) ou ExFAT sur un appareil et que l’un deux est à court d’espace, vous pouvez peut-être l’agrandir sans perdre aucun des fichiers qu’il contient.
+
+Pour agrandir un volume, vous devez supprimer le volume qui le suit sur l’appareil, puis déplacer le point de sortie du volume que vous souhaitez agrandir dans l’espace ainsi libéré. Vous ne pouvez pas agrandir le dernier volume d’un appareil.
+
+AVERTISSEMENT : si vous supprimez un volume, toutes ses données sont effacées. Assurez-vous de sauvegarder vos données avant de commencer.
+
+1. Choisissez Présentation > Afficher tous les appareils.
+
+2. Dans la barre latérale, sélectionnez l’appareil contenant le volume à agrandir puis cliquez sur le bouton Partition. 
+
+3. Dans le diagramme circulaire sur la gauche, sélectionnez le volume à supprimer puis cliquez sur le bouton Supprimer .
+
+4. Cliquez sur Appliquer. Le volume est supprimé, reformaté et tout l’espace libre est assigné au volume précédent.
+
+5. Cliquez sur OK.
+
+## Effacer et repartitionner un appareil
+
+Vous pouvez effacer tous les volumes d’un appareil et en créer de nouveaux. Par exemple, vous pouvez modifier le tableau de partition d’un périphérique de stockage USB, Thunderbolt ou autre d’Enregistrement de démarrage principal en tableau de partition GUID. Si vous souhaitez simplement effacer un volume, consultez la rubrique Effacer un volume.
+
+AVERTISSEMENT : l’effacement et le partitionnement d’un appareil détruisent toutes les données de tous les volumes de l’appareil.
+
+1. Choisissez Présentation > Afficher tous les appareils.
+
+2. Dans la barre latérale, sélectionnez l’appareil que vous souhaitez effacer et repartitionner, puis cliquez sur le bouton Effacer.
+
+Remarque : vous ne pouvez pas effacer l’appareil contenant votre volume de démarrage.
+
+3. Saisissez un nom pour le volume initial.
+
+4. Cliquez sur le menu local Tableau puis choisissez un format pour la partition initiale.
+
+Pour les partitions MS-DOS et ExFAT, le nom doit être de 11 caractères au maximum.
+
+   * Tableau de partition GUID : Utilisé pour tous les ordinateurs Mac à processeur Intel.
+
+   * Enregistrement de démarrage principal : Utilisé pour les partitions Windows qui seront au format MS-DOS (FAT) ou ExFAT.
+
+   * Table de partition Apple : Utilisé pour la compatibilité avec des ordinateurs Mac plus anciens à processeurs PowerPC.
+
+5. Cliquez sur Effacer, puis sur OK.
+
 > source : Apple.com
