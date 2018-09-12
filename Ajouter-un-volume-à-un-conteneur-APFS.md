@@ -27,3 +27,5 @@ Important : par mesure de précaution, nous vous conseillons de sauvegarder vos 
 8. Cliquez sur OK lorsque vous avez terminé.
 
 9. Cliquez sur Ajouter.
+
+> source : Apple.com
