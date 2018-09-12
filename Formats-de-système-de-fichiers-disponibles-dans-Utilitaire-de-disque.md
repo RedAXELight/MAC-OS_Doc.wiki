@@ -12,3 +12,5 @@ Les volumes peuvent également être formatés aux formats Mac OS étendu (le sy
 La fenêtre Utilitaire de disque affichant un volume Mac OS étendu.
 
 L’appareil doit contenir au moins un volume avec des données. Pour obtenir des instructions, consultez la rubrique Ajouter un volume à un appareil formaté comme Mac OS étendu, MS-DOS (FAT) ou ExFAT. Si un volume au format Mac OS étendu ne dispose pas de suffisamment d’espace disque disponible, vous pouvez l’agrandir.
+
+> Source : Apple.com
