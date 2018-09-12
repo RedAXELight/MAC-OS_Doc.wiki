@@ -59,3 +59,5 @@
 2. Cliquez sur le menu local « Ouverture de session automatique », puis choisissez un utilisateur ou Désactivé.
 
 3. Sélectionnez les options souhaitées. Si vous avez des questions, cliquez sur le bouton Aide pour obtenir des informations détaillées.
+
+> Source : Apple.com
