@@ -13,7 +13,7 @@ Les sauvegardes sont faites automatiquement toutes les 24h, chaque jour pour les
 
 # Restaurer
 
-## un ou des fichiers
+## Un ou des fichiers
 Si vous avez supprimer accidentellement un ou des fichiers, aller dans le répertoire où vous les avez supprimés, choisissez Entrer dans Time Machine depuis le menu Time Machine accessible via l’icône, ou cliquez sur Time Machine dans le Dock. Chercher les éléments à restaurer puis cliquez sur "restaurer".
 
 ## Restaurer l'intégralité d'une sauvegarde
