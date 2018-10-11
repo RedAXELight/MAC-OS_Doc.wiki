@@ -14,7 +14,7 @@ Les sauvegardes sont faites automatiquement toutes les 24h, chaque jour pour les
 # Restaurer
 
 ## Un ou des fichiers
-Si vous avez supprimer accidentellement un ou des fichiers, aller dans le répertoire où vous les avez supprimés, choisissez Entrer dans Time Machine depuis le menu Time Machine accessible via l’icône, ou cliquez sur Time Machine dans le Dock. Chercher les éléments à restaurer puis cliquez sur "restaurer".
+Si vous avez supprimé accidentellement un ou des fichiers, aller dans le répertoire où vous les avez supprimés, choisissez *"Entrer dans Time Machine"* depuis le menu Time Machine accessible via l’icône, ou cliquez sur *"Time Machine"* dans le Dock. Chercher les éléments à restaurer puis cliquez sur *"restaurer"*.
 
 ## Restaurer l'intégralité d'une sauvegarde
 Pour effectuer une restauration complète de votre Mac, lancez l’utilitaire « Restaurer à partir d’une sauvegarde Time Machine » de la fonctionnalité de récupération de macOS. Le disque que vous restaurez est effacé avant de recevoir le système macOS et les autres contenus de votre sauvegarde Time Machine.
