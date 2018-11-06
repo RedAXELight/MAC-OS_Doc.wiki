@@ -9,5 +9,6 @@ Ensuite, lancer l’assistant Boot Camp, cocher les cases et faites "installer".
 Attendre la fin du chargement.
 
 (un soucis est survenu chez nous, Boot Camp n'arrive pas à détecter Windows)
+
 Ensuite installer Windows.
 Pour plus d'aide, allez sur le site d'Apple: [https://support.apple.com/fr-ch/HT201468](https://support.apple.com/fr-ch/HT201468)
